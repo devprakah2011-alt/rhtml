@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog | ProsperEdge Financial Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top solid-nav" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><img src="logo-1755.jpg" alt="ProsperEdge" height="52"/></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+        <li class="nav-item"><a class="nav-link active-page" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-primary-custom" href="tel:9631442345"><i class="fas fa-phone-alt me-2"></i>Call Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="page-hero">
+  <div class="container">
+    <h1>Financial Insights &amp; Updates</h1>
+    <p>Stay updated with simple, practical insights on investments, markets, and financial planning.</p>
+    <div class="breadcrumb-custom"><a href="index.html">Home</a><span>/</span><span class="current">Blog</span></div>
+  </div>
+</div>
+
+<!-- Category Filter Tabs -->
+<section class="section-pad pb-0" style="padding-bottom:0!important">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-label mx-auto">Financial Insights &amp; Updates</div>
+      <h2 class="section-title">Latest <span>Insights</span></h2>
+      <p class="section-sub">Stay updated with simple, practical insights on investments, markets, and financial planning.</p>
+    </div>
+    <!-- Category Pills -->
+    <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+      <button class="blog-filter-btn active" data-filter="all">All Posts</button>
+      <button class="blog-filter-btn" data-filter="market-update"><i class="fas fa-chart-line me-1"></i>Market Updates</button>
+      <button class="blog-filter-btn" data-filter="investment-tips"><i class="fas fa-lightbulb me-1"></i>Investment Tips</button>
+      <button class="blog-filter-btn" data-filter="beginners-guide"><i class="fas fa-book-open me-1"></i>Beginner Guides</button>
+      <button class="blog-filter-btn" data-filter="myth-vs-fact"><i class="fas fa-balance-scale me-1"></i>Myth vs Fact</button>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="padding-top:2rem">
+  <div class="container">
+    <div class="row g-4" id="blogGrid">
+
+      <!-- Market Update 1 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="market-update">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img bi1" style="position:relative"><i class="fas fa-chart-line"></i><span class="blog-cat">Market Update</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> May 10, 2025</span><span><i class="far fa-clock"></i> 3 min read</span></div>
+            <h4>Sensex &amp; Nifty Weekly Recap: What Moved the Markets This Week</h4>
+            <p>A quick, jargon-free summary of this week's key market movements — what rose, what fell, and what it means for your portfolio.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Investment Tips 1 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="investment-tips">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img bi2" style="position:relative"><i class="fas fa-lightbulb"></i><span class="blog-cat">Investment Tips</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> May 5, 2025</span><span><i class="far fa-clock"></i> 5 min read</span></div>
+            <h4>5 Investment Mistakes to Avoid in Your 30s</h4>
+            <p>From chasing returns to skipping insurance — here are the five most common financial mistakes and how to sidestep them before they cost you crores.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beginner Guide 1 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="beginners-guide">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img bi3" style="position:relative"><i class="fas fa-book-open"></i><span class="blog-cat">Beginner Guide</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> April 28, 2025</span><span><i class="far fa-clock"></i> 6 min read</span></div>
+            <h4>What is SIP? A Complete Beginner's Guide to Systematic Investment Plans</h4>
+            <p>Never invested before? This plain-language guide explains what SIP is, how it works, and why even ₹500/month can grow into a significant corpus over time.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Myth vs Fact 1 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="myth-vs-fact">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img" style="background:linear-gradient(135deg,#1a2535,#2d6a9f);height:220px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative"><i class="fas fa-balance-scale" style="color:rgba(255,255,255,0.4)"></i><span class="blog-cat">Myth vs Fact</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> April 15, 2025</span><span><i class="far fa-clock"></i> 4 min read</span></div>
+            <h4>Myth vs Fact: 5 Common Mutual Fund Myths That Hold People Back</h4>
+            <p>"You need a lot of money to invest." "Mutual funds are risky." We bust the most popular myths that stop ordinary people from building wealth.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Market Update 2 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="market-update">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img" style="background:linear-gradient(135deg,#0d2a1a,#4caf50);height:220px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative"><i class="fas fa-chart-bar" style="color:rgba(255,255,255,0.4)"></i><span class="blog-cat">Market Update</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> April 5, 2025</span><span><i class="far fa-clock"></i> 3 min read</span></div>
+            <h4>RBI Policy Update: What the Rate Decision Means for Your Fixed Deposits &amp; Loans</h4>
+            <p>The RBI's latest repo rate call affects your home loan EMI, FD returns, and bond funds. Here's a simple breakdown of what changed and what to do next.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Investment Tips 2 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="investment-tips">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img" style="background:linear-gradient(135deg,#2c1a0d,#f59e0b);height:220px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative"><i class="fas fa-piggy-bank" style="color:rgba(255,255,255,0.4)"></i><span class="blog-cat">Investment Tips</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> March 20, 2025</span><span><i class="far fa-clock"></i> 5 min read</span></div>
+            <h4>How to Build Your First Emergency Fund — and Where to Park It</h4>
+            <p>Before you invest a single rupee in equities, you need this. Learn how much to save, how fast to build it, and the best low-risk instruments to hold it in.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Beginner Guide 2 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="beginners-guide">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img" style="background:linear-gradient(135deg,#2d6a9f,#81c784);height:220px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative"><i class="fas fa-rupee-sign" style="color:rgba(255,255,255,0.4)"></i><span class="blog-cat">Beginner Guide</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> March 5, 2025</span><span><i class="far fa-clock"></i> 7 min read</span></div>
+            <h4>Understanding ELSS: The Tax-Saving Mutual Fund Every Beginner Should Know</h4>
+            <p>ELSS gives you an 80C deduction and equity-level returns with the shortest lock-in of any tax-saving instrument. Here's how to pick the right fund.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Myth vs Fact 2 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="myth-vs-fact">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img" style="background:linear-gradient(135deg,#1a2535,#4caf50);height:220px;display:flex;align-items:center;justify-content:center;font-size:4rem;position:relative"><i class="fas fa-times-circle" style="color:rgba(255,255,255,0.4)"></i><span class="blog-cat">Myth vs Fact</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> February 18, 2025</span><span><i class="far fa-clock"></i> 4 min read</span></div>
+            <h4>Myth vs Fact: Is Real Estate Always Safer Than the Stock Market?</h4>
+            <p>Most people assume property is the safest investment. We compare 10-year returns, liquidity, taxes, and effort — and let the data speak for itself.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Investment Tips 3 -->
+      <div class="col-md-6 col-lg-4 blog-item" data-category="investment-tips">
+        <div class="blog-detail-card">
+          <div class="blog-detail-img bi1" style="position:relative"><i class="fas fa-chart-pie"></i><span class="blog-cat">Investment Tips</span></div>
+          <div class="blog-detail-body">
+            <div class="blog-meta"><span><i class="far fa-calendar-alt"></i> February 3, 2025</span><span><i class="far fa-clock"></i> 6 min read</span></div>
+            <h4>NPS vs PPF: Which Retirement Instrument Should You Choose in 2025?</h4>
+            <p>Tax benefits, lock-in periods, and expected returns — a clear comparison of India's two most popular long-term savings options to help you decide.</p>
+            <a href="#" class="read-more">Read Full Article <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="cta-strip">
+  <div class="container text-center">
+    <h2>Have a Financial Question?</h2>
+    <p>Book a free consultation and get expert answers tailored to your situation.</p>
+    <a href="consultation.html" class="btn btn-white btn-lg me-3 mb-2">Book Free Consultation</a>
+    <a href="tel:9631442345" class="btn btn-lg mb-2" style="border:2px solid white;color:white;border-radius:50px;padding:0.75rem 2rem;font-weight:700;">Call: 9631442345</a>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-lg-5"><img src="logo-1755.png" alt="ProsperEdge" height="52" class="mb-3"/><p class="footer-desc">ProsperEdge Financial Services provides personalised financial planning and investment guidance to help individuals, families, and businesses build, protect, and grow their wealth.</p><p class="footer-desc mt-2">NISM-certified advisory — transparent, goal-based, and client-first.</p><div class="social-links mt-3"><a href="https://wa.me/919631442345" target="_blank"><i class="fab fa-whatsapp"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+      <div class="col-sm-6 col-lg-3"><h6 class="footer-heading">Quick Links</h6><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="col-sm-6 col-lg-4"><h6 class="footer-heading">Contact</h6><ul class="footer-links contact-list"><li><i class="fas fa-user"></i> Ritesh Kumar</li><li><i class="fas fa-briefcase"></i> Financial Planner</li><li><a href="tel:9631442345"><i class="fas fa-phone-alt"></i> 9631442345</a></li><li><a href="mailto:contact@prosperedge.co.in"><i class="fas fa-envelope"></i> contact@prosperedge.co.in</a></li><li><i class="fas fa-map-marker-alt"></i> Pakur, Jharkhand</li></ul></div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,0.07);padding:1rem 0;margin-bottom:0.25rem;"><p style="color:rgba(255,255,255,0.35);font-size:0.76rem;margin:0;line-height:1.6;"><i class="fas fa-exclamation-circle me-1" style="color:rgba(255,200,50,0.55);"></i><strong style="color:rgba(255,255,255,0.45);">Disclaimer:</strong> All investments are subject to market risks. Please read all scheme-related documents carefully before investing.</p></div>
+    <div class="footer-bottom"><div class="row align-items-center"><div class="col-md-6"><p>&copy; 2025 ProsperEdge Financial Services. All Rights Reserved.</p></div><div class="col-md-6 text-md-end"><a href="privacy.html">Privacy Policy</a><span class="mx-2" style="color:rgba(255,255,255,0.3)">|</span><a href="terms.html">Terms &amp; Conditions</a></div></div></div>
+  </div>
+</footer>
+<a href="https://wa.me/919631442345" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<button class="scroll-top" id="scrollTop"><i class="fas fa-chevron-up"></i></button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body></html>
