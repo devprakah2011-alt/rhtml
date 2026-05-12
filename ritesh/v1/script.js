@@ -152,6 +152,24 @@ $(document).ready(function () {
     }, 1500);
   });
 
+  /* ---- BLOG CATEGORY FILTER ---- */
+  $(document).on("click", ".blog-filter-btn", function () {
+    $(".blog-filter-btn").removeClass("active");
+    $(this).addClass("active");
+    var filter = $(this).data("filter");
+    if (filter === "all") {
+      $(".blog-item").removeClass("hidden");
+    } else {
+      $(".blog-item").each(function () {
+        if ($(this).data("category") === filter) {
+          $(this).removeClass("hidden");
+        } else {
+          $(this).addClass("hidden");
+        }
+      });
+    }
+  });
+
   /* ---- MOBILE NAVBAR CLOSE ON OUTSIDE CLICK ---- */
   $(document).on("click", function (e) {
     if (!$(e.target).closest("#mainNav").length) $("#navMenu").collapse("hide");
