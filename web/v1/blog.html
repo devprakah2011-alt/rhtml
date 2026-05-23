@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CodeBrivo Blog — Web development tips, guides, and insights on WordPress, Laravel, Node.js, React and more.">
+<title>Blog — CodeBrivo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<nav class="navbar scrolled" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">CodeBrivo</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html" class="active">Blog</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta"><a href="landing.html" class="btn btn-primary" style="padding:10px 22px;font-size:14px;">Get Free Quote ↗</a></div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  <a href="landing.html" class="btn btn-primary" style="margin-top:12px;">Get Free Quote</a>
+</div>
+
+<div style="padding:140px 0 80px;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(139,92,246,0.12) 0%,transparent 60%);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr auto;align-items:center;gap:32px;flex-wrap:wrap;">
+      <div>
+        <div class="label"><span class="label-dot"></span>Our Blog</div>
+        <h1 style="margin-bottom:16px;">Insights &amp; <span class="text-grad">Guides</span></h1>
+        <p style="font-size:17px;max-width:500px;">Practical articles on web development, design, and growing your digital business.</p>
+      </div>
+      <div>
+        <input type="text" id="blogSearch" class="form-control" placeholder="🔍 Search articles..." style="width:280px;padding:14px 18px;">
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <!-- CATEGORIES -->
+    <div style="display:flex;gap:10px;margin-bottom:40px;flex-wrap:wrap;" class="fade-up">
+      <button onclick="filterCat('all')" class="btn btn-primary" style="padding:8px 20px;font-size:13px;" id="cat-all">All</button>
+      <button onclick="filterCat('nodejs')" class="btn btn-outline" style="padding:8px 20px;font-size:13px;" id="cat-nodejs">Node.js</button>
+      <button onclick="filterCat('wordpress')" class="btn btn-outline" style="padding:8px 20px;font-size:13px;" id="cat-wordpress">WordPress</button>
+      <button onclick="filterCat('react')" class="btn btn-outline" style="padding:8px 20px;font-size:13px;" id="cat-react">React</button>
+      <button onclick="filterCat('laravel')" class="btn btn-outline" style="padding:8px 20px;font-size:13px;" id="cat-laravel">Laravel</button>
+      <button onclick="filterCat('tips')" class="btn btn-outline" style="padding:8px 20px;font-size:13px;" id="cat-tips">Dev Tips</button>
+    </div>
+
+    <!-- FEATURED -->
+    <div class="card fade-up" style="display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;margin-bottom:48px;padding:0;border-radius:var(--radius-xl);">
+      <div style="background:linear-gradient(135deg,#1a0533,#0a1628);display:flex;align-items:center;justify-content:center;font-size:100px;padding:60px;min-height:280px;">🚀</div>
+      <div style="padding:40px;">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+          <span style="background:var(--purple);color:#fff;font-size:11px;font-weight:700;padding:4px 12px;border-radius:6px;text-transform:uppercase;">FEATURED</span>
+          <span class="pill">Node.js</span>
+        </div>
+        <h2 style="font-size:1.6rem;margin-bottom:16px;line-height:1.3;">How to Deploy a Node.js App on Hostinger VPS in 2025</h2>
+        <p style="font-size:14px;line-height:1.8;margin-bottom:24px;">Step-by-step guide to getting your Node.js application live with Nginx, PM2, and SSL. From zero to production in under an hour.</p>
+        <div style="display:flex;align-items:center;gap:16px;font-size:12px;color:var(--text-muted);margin-bottom:24px;">
+          <span>📅 May 10, 2025</span>
+          <span>⏱ 8 min read</span>
+          <span>👁 2.4k views</span>
+        </div>
+        <a href="blog-detail.html" class="btn btn-primary">Read Article →</a>
+      </div>
+    </div>
+
+    <!-- BLOG GRID -->
+    <div class="grid-3" id="blogGrid">
+      <div class="card blog-card fade-up" data-cat="nodejs">
+        <div class="blog-img" style="background:linear-gradient(135deg,#0f2027,#1a0533);">🔧<span class="blog-cat-badge">Node.js</span></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 Apr 28, 2025</span><span>⏱ 6 min</span></div>
+          <div class="blog-title">Building a REST API with Express.js and MongoDB</div>
+          <p class="blog-excerpt">Learn how to create a production-ready REST API from scratch using Express.js, MongoDB, and JWT authentication.</p>
+          <a href="blog-detail.html" class="blog-link">Read More →</a>
+        </div>
+      </div>
+      <div class="card blog-card fade-up" data-cat="wordpress">
+        <div class="blog-img" style="background:linear-gradient(135deg,#0a1628,#162040);">⚡<span class="blog-cat-badge" style="background:rgba(59,130,246,0.8);">WordPress</span></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 Apr 22, 2025</span><span>⏱ 5 min</span></div>
+          <div class="blog-title">10 Ways to Speed Up Your WordPress Site Instantly</div>
+          <p class="blog-excerpt">Practical performance tips that cut your page load time and boost your Google rankings without expensive plugins.</p>
+          <a href="blog-detail.html" class="blog-link">Read More →</a>
+        </div>
+      </div>
+      <div class="card blog-card fade-up" data-cat="react">
+        <div class="blog-img" style="background:linear-gradient(135deg,#001524,#0a2a3a);">⚛️<span class="blog-cat-badge" style="background:rgba(6,182,212,0.8);">React</span></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 Apr 15, 2025</span><span>⏱ 7 min</span></div>
+          <div class="blog-title">React vs Next.js — Which Should You Choose in 2025?</div>
+          <p class="blog-excerpt">A practical comparison to help you pick the right framework for your next web project based on your specific needs.</p>
+          <a href="blog-detail.html" class="blog-link">Read More →</a>
+        </div>
+      </div>
+      <div class="card blog-card fade-up" data-cat="laravel">
+        <div class="blog-img" style="background:linear-gradient(135deg,#1a0505,#2a0a0a);">🔴<span class="blog-cat-badge" style="background:rgba(239,68,68,0.8);">Laravel</span></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 Apr 8, 2025</span><span>⏱ 6 min</span></div>
+          <div class="blog-title">Laravel 11 — Everything New You Need to Know</div>
+          <p class="blog-excerpt">A complete walkthrough of what's new in Laravel 11 and how it affects your existing and new projects.</p>
+          <a href="blog-detail.html" class="blog-link">Read More →</a>
+        </div>
+      </div>
+      <div class="card blog-card fade-up" data-cat="tips">
+        <div class="blog-img" style="background:linear-gradient(135deg,#0f1a0a,#1a2e0f);">💡<span class="blog-cat-badge" style="background:rgba(34,197,94,0.8);">Dev Tips</span></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 Mar 30, 2025</span><span>⏱ 4 min</span></div>
+          <div class="blog-title">10 VS Code Extensions Every Web Developer Needs</div>
+          <p class="blog-excerpt">The essential VS Code extensions that will make you code faster, smarter, and with fewer bugs every day.</p>
+          <a href="blog-detail.html" class="blog-link">Read More →</a>
+        </div>
+      </div>
+      <div class="card blog-card fade-up" data-cat="tips">
+        <div class="blog-img" style="background:linear-gradient(135deg,#1a1505,#2a2005);">📈<span class="blog-cat-badge" style="background:rgba(245,158,11,0.8);">Dev Tips</span></div>
+        <div class="blog-body">
+          <div class="blog-meta"><span>📅 Mar 18, 2025</span><span>⏱ 5 min</span></div>
+          <div class="blog-title">How to Get Your First Client as a Freelance Developer</div>
+          <p class="blog-excerpt">Practical strategies for landing your first paying client as a freelance web developer, even with no portfolio.</p>
+          <a href="blog-detail.html" class="blog-link">Read More →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div style="display:flex;justify-content:center;gap:8px;margin-top:48px;" class="fade-up">
+      <button class="btn btn-primary" style="padding:10px 20px;font-size:14px;">1</button>
+      <button class="btn btn-outline" style="padding:10px 20px;font-size:14px;">2</button>
+      <button class="btn btn-outline" style="padding:10px 20px;font-size:14px;">3</button>
+      <button class="btn btn-outline" style="padding:10px 20px;font-size:14px;">Next →</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section section-dark">
+  <div class="container text-center" style="max-width:560px;">
+    <div class="fade-up">
+      <div class="label" style="justify-content:center;"><span class="label-dot"></span>Newsletter</div>
+      <h2 style="margin-bottom:16px;">Get Weekly <span class="text-grad">Dev Tips</span></h2>
+      <p style="margin-bottom:32px;">Join 500+ developers who get our best articles, tutorials, and tips delivered every Thursday.</p>
+      <div style="display:flex;gap:12px;">
+        <input type="email" class="form-control" placeholder="your@email.com" style="flex:1;">
+        <button class="btn btn-primary">Subscribe →</button>
+      </div>
+      <p style="font-size:12px;margin-top:12px;color:var(--text-muted);">No spam. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo">CodeBrivo</div><p>Premium web & software development from West Bengal, India.</p><div class="footer-social"><div class="social-btn">𝕏</div><div class="social-btn">in</div><div class="social-btn">fb</div></div></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">Website Design</a></li><li><a href="services.html">WordPress</a></li><li><a href="services.html">Laravel</a></li><li><a href="services.html">Node.js</a></li><li><a href="services.html">React.js</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="landing.html">Get a Quote</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:hello@codebrivo.com">hello@codebrivo.com</a></li><li><a>West Bengal, India</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 CodeBrivo. All rights reserved.</p><p>codebrivo.com</p></div>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/91XXXXXXXXXX" target="_blank"><div class="pulse"></div>💬</a>
+<script src="js/main.js"></script>
+<script>
+function filterCat(cat) {
+  document.querySelectorAll('[id^="cat-"]').forEach(b => {
+    b.className = 'btn btn-outline'; b.style.padding='8px 20px'; b.style.fontSize='13px';
+  });
+  const active = document.getElementById('cat-'+cat);
+  active.className = 'btn btn-primary'; active.style.padding='8px 20px'; active.style.fontSize='13px';
+  document.querySelectorAll('.blog-card').forEach(c => {
+    c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
